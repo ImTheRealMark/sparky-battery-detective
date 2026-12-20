@@ -1,6 +1,6 @@
 # Sparky Battery Detective
 
-On-phone battery detective for all Android. No ADB, PC, account or internet.
+On-phone battery detective for all Android. No ADB, PC, account or internet. ▶️ **[Watch the promo video](media/Sparky-Battery-Detective-promo.mp4)**
 
 > **Plug in and know straight away if your charger is slow.** Live watts, plain Slow / Normal / Fast verdict, decimal percentage while charging and discharging, pixel-shift burn-in protection.
 
