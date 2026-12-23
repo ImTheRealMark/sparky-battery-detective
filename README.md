@@ -4,15 +4,15 @@
 
 > **Plug in and know straight away if your charger is slow.** Live battery-side watts and mA, a plain Slow / Normal / Fast / Super fast verdict, roughly how much charge you will gain in 30 minutes, and a YOU NOW marker on a common-charger scale. Slow? Try a different cable or charger and plug in again to compare. Near full or hot, every charger slows down, so 20-70% is the fairest check.
 
-> **New in V24: optional auto logging.** Off by default. Turn it on in History/settings and the app records about one sample a minute all day and night, including every charging session with average/peak watts and the actual time to 100%, keeps going when you close the app, and restarts after a reboot. Estimated cost is about **0.1 to 0.5% battery per day (estimate, not measured)**; no wake lock is held, a small notification shows it is on with a Turn off button, and any gaps Android forces in deep sleep are marked in the log and treated as unknown, never guessed. Leave it on for a week and the report can show your worst hours, best and worst days, overnight drain, signal and heat evidence, health trend and forecast time left.
+> **New in V25: crash fix and separate History and Settings tabs.** Fixed a crash when turning auto logging on during manual logging. History and Settings are now separate tabs, the Apps summary is richer, and the lock screen and charging display settings are clearer. **New in V24: optional auto logging.** Off by default. Turn it on in Settings and the app records about one sample a minute all day and night, including every charging session with average/peak watts and the actual time to 100%, keeps going when you close the app, and restarts after a reboot. Estimated cost is about **0.1 to 0.5% battery per day (estimate, not measured)**; no wake lock is held, a small notification shows it is on with a Turn off button, and any gaps Android forces in deep sleep are marked in the log and treated as unknown, never guessed. Leave it on for a week and the report can show your worst hours, best and worst days, overnight drain, signal and heat evidence, health trend and forecast time left.
 
 **Start in 30 seconds**
 
 1. Install `Sparky-Battery-Detective.apk` from Releases (updates install over earlier versions and keep your log).
 2. For a one-day test, tap **Start Logging**, use the phone normally, include one night unplugged.
-3. For the full picture, turn on **Auto logging** in History/settings and leave it a week. Set retention to 30 days there if you want the log bounded.
+3. For the full picture, turn on **Auto logging** in Settings and leave it a week. Set retention to 30 days there if you want the log bounded.
 4. Plug in any time to check charger speed live on the Charging tab.
-5. To export, go to **History/settings** and tap **Export / Share Report** in **Share Evidence** at the top: plain-English TXT, minute-by-minute CSV, JSON and an HTML chart report, plus print/PDF.
+5. To export, go to **History** and tap **Export / Share Report** in **Share Evidence** at the top: plain-English TXT, minute-by-minute CSV, JSON and an HTML chart report, plus print/PDF.
 
 **What the evidence covers**
 
@@ -58,9 +58,9 @@ Charging-display previews with example readings:
 - **Drain rates, separated properly.** Screen-on, screen-off and overall drain in %/hour, from regular one-minute samples only. Lock/unlock instant rows are counted separately and excluded from the maths, so they cannot skew the rates.
 - **Sleep evidence.** Longest screen-off stretch, every 30-minute-plus sleep stretch with %/hour, Doze/device-idle time and charge-counter change in mAh.
 - **Health evidence, never invented.** Estimated full capacity from the charge counter, design capacity for known exact models (unknown models are never guessed; you can enter it yourself), phone-reported cycle count where the manufacturer supplies it, and estimated equivalent full cycles for the logged period only, clearly labelled as not a lifetime count.
-- **Top apps by screen time** (optional Usage Access), with the exact usage window dates. Android does not share per-app exact battery use with normal apps, so the app shows screen time and says so, instead of inventing battery figures.
+- **Top apps by screen time** (optional Usage Access), with a richer Apps summary and the exact usage window dates. Android does not share per-app exact battery use with normal apps, so the app shows screen time and says so, instead of inventing battery figures.
 - **Context during the log.** Temperature, voltage, current, network, Wi-Fi signal, radios, refresh rate, thermal state, memory and storage, sampled cheaply once a minute. Expensive per-app queries run only when you open or export.
-- **Shareable evidence.** To export, go to **History/settings** and tap **Export / Share Report** in **Share Evidence** at the top. One tap exports a plain-English TXT summary, the full minute-by-minute CSV, a JSON file with verdict evidence and every sample, and an HTML chart report. Clearing a log keeps one previous log, and exports compare current vs previous.
+- **Shareable evidence.** To export, go to **History** and tap **Export / Share Report** in **Share Evidence** at the top. One tap exports a plain-English TXT summary, the full minute-by-minute CSV, a JSON file with verdict evidence and every sample, and an HTML chart report. Clearing a log keeps one previous log, and exports compare current vs previous.
 
 ## Charging analysis
 
@@ -76,9 +76,16 @@ Charging-display previews with example readings:
 - **Label and compare chargers.** Name the last charge session (e.g. "Kitchen 3.1A charger, short cable"), then compare sessions by average watts. Also: fastest 20-80% charge time, thermal-throttling note (average watts below 35 °C vs 40 °C+), charge curve by battery-level band, charging dropout count, wired/wireless label, battery-side kWh with cost only if you enter your tariff, and an optional 80% reached alert while logging.
 - **Search the official spec.** One button opens a Google search for your exact manufacturer and model plus "official specifications maximum charging watts amps" in your browser, only when tapped. A second button copies that search term plus a charger comparison term. The app itself has no internet permission and sends nothing.
 
+## New in V25: crash fix, separate History and Settings tabs
+
+- **Crash fixed.** Turning auto logging on during manual logging no longer crashes the app.
+- **History and Settings are now separate tabs.** History holds the log, calendar and export; Settings holds auto logging, charging-display and lock-screen choices.
+- **Richer Apps summary** and clearer lock screen and charging display settings.
+- Installs over the previous version, keeping your log and settings. Host-tested.
+
 ## New in V24: optional auto logging, alerts and deeper evidence
 
-- **Auto logging (off by default)** in History/settings: about one sample a minute all day, including charging speeds and each session's actual time to 100%, survives closing the app, restarts after reboot and app updates, small ongoing notification with Turn off. Estimated cost about 0.1 to 0.5% battery per day (estimate, not measured). No wake lock; Android may space samples out in deep sleep and those gaps are marked and treated as unknown. The dashboard and Settings show the current state in plain text. Retention (keep all / 7 / 30 / 90 days) is now also checked once a day while logging, so a week of auto logging stays bounded if you chose a limit.
+- **Auto logging (off by default)** in Settings: about one sample a minute all day, including charging speeds and each session's actual time to 100%, survives closing the app, restarts after reboot and app updates, small ongoing notification with Turn off. Estimated cost about 0.1 to 0.5% battery per day (estimate, not measured). No wake lock; Android may space samples out in deep sleep and those gaps are marked and treated as unknown. The dashboard and Settings show the current state in plain text. Retention (keep all / 7 / 30 / 90 days) is now also checked once a day while logging, so a week of auto logging stays bounded if you chose a limit.
 - **Charge sessions completed:** start/end %, duration, average and peak watts, actual time to 100% when reached; sessions that unplug early or are still charging say so instead of claiming a time. Plug/unplug rows pin session start and end.
 - **New deep-dive cards:** worst rolling hours, signal (Wi-Fi and mobile, weak-versus-strong standby drain), and wakeups (honest proxy; the real wakelock list needs ADB/root and is not invented). Best and worst logged days join week/month summaries and the report, alongside forecast time left (estimate with basis), cycle count, and charging cost when you entered a tariff.
 - **Optional alerts, off by default, no extra wakeups:** drain alert for fast standby drain (3/5/8% in an hour, at most once per 6 hours), charge-limit alert at 80/85/90/95%, and a weekly summary notification. All checked only on the existing logging minute tick.
@@ -96,7 +103,7 @@ The Insights tab gains a Deep dive section, all worked out from your own log on 
 - **Capacity trend confidence**: early versus late estimated full capacity with wild readings rejected, and confidence tied to reading count and log span, never high from a handful of points.
 - **What to try**: only actions your own log supports, each with its numbers. Nothing is recommended without evidence.
 
-Missing fields in older log rows count as unknown and are left out, never read as off or zero. Short logs say "not enough log yet" with the counts so far instead of inventing a score. The deep dive is included in TXT, JSON and HTML exports, and History/settings gains **Print / Save PDF Report** using Android's print screen. No new permissions, no internet permission, no wake lock, nothing extra running in the background: analysis runs only while the app is open, print only when tapped. Same package and signing key, installs over V22 keeping log and settings.
+Missing fields in older log rows count as unknown and are left out, never read as off or zero. Short logs say "not enough log yet" with the counts so far instead of inventing a score. The deep dive is included in TXT, JSON and HTML exports, and History gains **Print / Save PDF Report** using Android's print screen. No new permissions, no internet permission, no wake lock, nothing extra running in the background: analysis runs only while the app is open, print only when tapped. Same package and signing key, installs over V22 keeping log and settings.
 
 ## New in V21: polished icon, much larger blue shocks
 
@@ -111,7 +118,7 @@ The Detective Ring icon is redrawn with gradients, a glass lens, refined handle 
 
 ## New in V19: rapid blue lightning shocks, cleaner percentage
 
-- **Super fast blue effect fixed.** The V18 blue arcs followed the circle and changed slowly. V19 replaces them with rapid lightning shocks: seven staggered bolts strike across the ring and outward at diagonal angles (up to about 53 degrees off straight-out), fork into branches, flash white-hot and die in about 145 milliseconds, then strike again at a fresh angle. Deviated sparks included. The faint jagged ring stays underneath; the orbit ring is removed for blue so the shocks stand out. Check it any time with the hidden **Debug** word at the bottom of History/settings (super fast is test 3 of 3).
+- **Super fast blue effect fixed.** The V18 blue arcs followed the circle and changed slowly. V19 replaces them with rapid lightning shocks: seven staggered bolts strike across the ring and outward at diagonal angles (up to about 53 degrees off straight-out), fork into branches, flash white-hot and die in about 145 milliseconds, then strike again at a fresh angle. Deviated sparks included. The faint jagged ring stays underneath; the orbit ring is removed for blue so the shocks stand out. Check it any time with the hidden **Debug** word at the bottom of Settings (super fast is test 3 of 3).
 - **No est. label beside the percentage.** Dashboard, charging display and notification now show a clean decimal percentage, and the ring caption reads SUPER FAST CHARGING. The decimal percentage and Super fast verdict are still estimates; that is explained in the app details (Amps vs watts card and charging evidence) and in this README, instead of a label on every reading.
 - Animation redraws stay hard-capped at 12/20/30 fps, pause when hidden, and stop in Off/Reduce motion. Bolt counts are bounded and nothing is allocated per frame. Pixel-shift burn-in protection unchanged. No new permissions, no internet permission, no wake lock.
 - Same package and signing key, so V19 installs over V18 and keeps your log and settings.
@@ -119,14 +126,14 @@ The Detective Ring icon is redrawn with gradients, a glass lens, refined handle 
 ## New in V18: concept charging effects and hidden Debug test
 
 - **Charging effects closer to the concept.** Ambient coloured halo spilling onto the black background and a white-hot core line in the neon ring. Slow charging: red smoky wavy rings (three layers plus a faint inner echo) breathing with embers drifting up. Normal/fast: green orbit dots with trails and bright centres, guide dots and a rotating dashed outer ring. Super fast: blue jagged electric ring hugging the arc, branching lightning arcs with white cores, and sparks flying out (reworked into rapid outward shocks in V19). All drawn procedurally in code, no images, no assets.
-- **Hidden Debug test.** Tap the small **Debug** word at the very bottom of History/settings to cycle all three test screensavers with example readings: slow red 34.16%, normal green 58.42%, super fast blue 84.16%. It auto-advances every 4 seconds, tap for next, long-press to close. Readings are examples, labelled DEBUG on screen, never measured data.
+- **Hidden Debug test.** Tap the small **Debug** word at the very bottom of Settings to cycle all three test screensavers with example readings: slow red 34.16%, normal green 58.42%, super fast blue 84.16%. It auto-advances every 4 seconds, tap for next, long-press to close. Readings are examples, labelled DEBUG on screen, never measured data.
 - **Pixel shift and battery caps kept.** The whole display, Debug label included, still pixel-shifts on your interval/amount. Animation redraws stay hard-capped at 12/20/30 fps (Low/Normal/High), pause when hidden, and stop in Off/Reduce motion. Effect loop counts are bounded and nothing is allocated per frame; the screen being on and its brightness remain the main battery cost.
 - Same package and signing key, so V18 installs over V17 and keeps your log and settings. No new permissions, no internet permission, no wake lock.
 
 ## New in V17: export directions under logging
 
-- Under the **Start Logging** button, the app now says: **"To export, go to History/settings and tap Export / Share Report in Share Evidence at the top."**
-- The export card itself also says **"Export is here in History/settings"**, so the location is clear when you arrive.
+- Under the **Start Logging** button, the app now says: **"To export, go to History and tap Export / Share Report in Share Evidence at the top."**
+- The export card itself also says **"Export is here in History"**, so the location is clear when you arrive.
 - No behaviour, permission or battery change. Same package and signing key, so V17 installs over V16 and keeps your log and settings.
 
 ## New in V16: charging verdict tiles and charger comparison
@@ -138,7 +145,7 @@ The Detective Ring icon is redrawn with gradients, a glass lens, refined handle 
 
 ## New in V9: dashboard, live graphs and smart reporting
 
-- **Five-tab layout** matching the dashboard design: Dashboard, Charging, Insights, Apps and History. The Dashboard hero shows the ring, charging state, rough % gain in 30 minutes, watts/mA and health/forecast/cycle pills, then the battery timeline, insights, charging diagnostics and app activity summaries.
+- **Six-tab layout:** Dashboard, Charging, Insights, Apps, History and Settings. The Dashboard hero shows the ring, charging state, rough % gain in 30 minutes, watts/mA and health/forecast/cycle pills, then the battery timeline, insights, charging diagnostics and app activity summaries.
 - **Decimal percentage estimate while charging and discharging** (for example 70.42%) from the charge counter, estimated full capacity and measured current. It is an estimate, kept in step with Android's whole percentage.
 - **Live sparkline cards** for voltage, current, watts and temperature. Tap any card for its detail graph with 10m / 1h / 6h / whole-log ranges, average/lowest/highest and a plain-English explanation. Sparklines use samples already logged; live values refresh only while the app is open.
 - **Charging power by battery level** bars and a **charging profile** graph (watts plus temperature) from logged charging samples, so taper, weak chargers and heat are easy to see.
@@ -152,12 +159,12 @@ The Detective Ring icon is redrawn with gradients, a glass lens, refined handle 
 
 ## New in V10: optional charging display
 
-- **Off by default.** History/Settings has a Charging display card with Off, Screensaver and Overlay modes.
+- **Off by default.** Settings has a Charging display card with Off, Screensaver and Overlay modes.
 - **Screensaver mode** is a proper Android DreamService. Choose Sparky Battery Detective in Android screensaver settings; Android decides when it starts, usually while charging and idle.
 - **Overlay mode** is separate and explicit. It only runs after you choose Overlay, grant Android overlay permission, and plug in. Tap it to dismiss; unplugging stops it; a visible notification has a Stop button.
 - Shows clock/date, decimal percentage estimate where trustworthy, charging verdict, temperature, voltage, estimated time to full, watts and mA.
 - Colour choices, font styles, text sizes and brightness/dim choices. The whole display moves slightly every minute to reduce pixel burn-in.
-- **Lock-screen limit:** neither mode replaces Samsung/Android's secure lock screen or bypasses unlocking. Screensaver is controlled by Android. Overlay may appear over other apps and, where Android/Samsung allows, the lock screen, but secure lock-screen parts can still hide it. Anyone who can see the phone can see these battery stats while it is shown.
+- **Lock-screen limit (settings clearer in V25):** neither mode replaces Samsung/Android's secure lock screen or bypasses unlocking. Screensaver is controlled by Android. Overlay may appear over other apps and, where Android/Samsung allows, the lock screen, but secure lock-screen parts can still hide it. Anyone who can see the phone can see these battery stats while it is shown.
 - Screen-on displays use extra battery. Dim is recommended. No internet permission or wake lock is added; overlay permission is declared for the optional mode and only requested when you tap Grant.
 
 ## New in V11: live decimal, taper-aware ETA, charging notification, customisation
@@ -205,7 +212,7 @@ V13 was checked feature by feature against AmpereFlow's public Play listing. The
 - **Amps vs watts, plain English.** New card at the top of the Charging tab: mA is flow (1,000 mA = 1A), watts is total power (volts × amps), compare watts because fast chargers raise voltage (2A at 5V is 10W, 2A at 9V is 18W), and battery-side readings normally sit below the charger label.
 - **Text-heavy screens redesigned, nothing removed.** Long summaries (dashboard insights/charging/apps, verdict, charge time, leaderboard, charging analysis, insights, health, day detail, week/month) start as a short preview with a Show details button; the full text is one tap away. Long explanations (auto colour, timeout, animation/battery cost, shortcuts, pixel shift, notification, widget, spec search, screen-off test) sit behind labelled "About…" buttons. Section breaks split Dashboard, Charging, Insights and History into scannable chunks, and drain tiles are now a bigger 2×2 grid. Every figure and sentence from V14 is still there, only moved behind expand/tap.
 - **Settings as two-column icon tiles.** Charging-display look, animation/burn-in and show/hide controls, plus notification format and widget style/metric, are two-column tiles with icons instead of a long button list.
-- **Sticky live preview.** On the History/settings page a small live preview of the charging display stays pinned above the bottom navigation while you scroll and change settings, updating on every tile/toggle change and once a second with live readings. Tap ✕ to hide it; Preview charging display brings it back. It hides on other pages and does not animate while hidden.
+- **Sticky live preview.** On the Settings page a small live preview of the charging display stays pinned above the bottom navigation while you scroll and change settings, updating on every tile/toggle change and once a second with live readings. Tap ✕ to hide it; Preview charging display brings it back. It hides on other pages and does not animate while hidden.
 
 ## Privacy
 
@@ -219,8 +226,8 @@ V13 was checked feature by feature against AmpereFlow's public Play listing. The
 1. Download `Sparky-Battery-Detective.apk` from Releases and install it (allow install from your browser/files app if Android asks).
 2. Open it, tap **Start Logging**, and allow notifications so the Stop button stays visible.
 3. Best test: charge to 100%, unplug, start logging, use the phone normally for a day and include one night unplugged.
-4. Optional: turn on auto logging in History/settings for a week of evidence, and/or the app-usage drain estimate there (Usage Access explained before granting).
+4. Optional: turn on auto logging in Settings for a week of evidence, and/or the app-usage drain estimate there (Usage Access explained before granting).
 5. Charging test: plug in, open the Charging tab for live mA/watts and sparkline cards, then run the screen-off charge test for 10+ minutes locked.
-6. To export, go to **History/settings** and tap **Export / Share Report** in **Share Evidence** at the top, then send the files wherever you want them analysed. The History tab also exports a single day, the last 7 days or the last 30 days.
+6. To export, go to **History** and tap **Export / Share Report** in **Share Evidence** at the top, then send the files wherever you want them analysed. The History tab also exports a single day, the last 7 days or the last 30 days.
 
 Updates install over earlier versions and keep your log (same package and signing key). Verify downloads against `SHA256SUMS.txt`.
