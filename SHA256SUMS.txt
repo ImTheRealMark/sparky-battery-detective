@@ -1,1 +1,2 @@
-0a51f9ce1dabe51b6dd7154a879f1b6bb69bdd4590522f89ebc56c14d93155ee  Sparky-Battery-Detective.apk
+253fe1c8838b9db79b5a0bda4abadac1d6b040b2956feac8fe369dbfcd33cc8f  Sparky-Battery-Detective.apk
+ee697a46fab1f8d8280b31946b492b908e39f1fcfa6e5c83104684f8b4b39bf4  Sparky-Battery-Detective-V22-source.zip
