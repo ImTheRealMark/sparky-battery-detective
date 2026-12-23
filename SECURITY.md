@@ -6,7 +6,19 @@ destination in the share sheet.
 
 - Never post exported logs publicly without checking them first. They
   contain device model, battery readings and app screen-time names.
-- Usage Access is optional. Only grant it if you want the top-apps list.
+- Auto logging is off by default. When you turn it on it records about
+  one sample a minute all day, including charging, restarts after
+  reboot, and shows an ongoing notification with Turn off. Estimated
+  cost about 0.1 to 0.5% battery per day (estimate, not measured). No
+  wake lock is held. Turn it off in History/settings or from the
+  notification; stopping also turns auto logging off so it cannot
+  restart silently.
+- The app-usage drain estimate is off by default and needs Usage
+  Access. While it is off, usage data is not read at all, even if the
+  Android permission was granted earlier. Figures are estimates split
+  by screen time, never exact per-app battery use.
+- Drain alert, charge-limit alert and weekly summary are off by
+  default and are checked only on the logging minute tick.
 - Retention (7/30/90 days) deletes older samples from this phone only,
   including the previous log. Export first if you want to keep them.
 - Day/week/month exports contain only that period's rows. Check any
