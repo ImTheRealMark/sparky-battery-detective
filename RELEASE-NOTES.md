@@ -1,3 +1,27 @@
+# Sparky Battery Detective v25.0
+
+## Crash fix, separate History and Settings tabs
+
+Fixed a crash when turning auto logging on during manual logging. History and Settings are now separate tabs. The Apps summary is richer, and the lock screen and charging display settings are clearer.
+
+Installs over the previous version, keeping your log and settings. Host-tested.
+
+Download `Sparky-Battery-Detective.apk` below (no version number in the filename).
+
+SHA-256:
+
+```text
+d4c2063b5f9f6fa6e02967e0f685011d7edc622f1572aa5ab0eed451816c1042
+```
+
+Source ZIP SHA-256:
+
+```text
+cf19c9b916075bf9b3c6e1ab294d2a78de73dc72d43185e5e04100a9822e74ab
+```
+
+---
+
 # Sparky Battery Detective v24.0
 
 ## Optional auto logging: leave it a week, see the evidence
