@@ -69,6 +69,11 @@ No internet permission, no account, no ads or tracking. Logging only when you sw
 - **Label and compare chargers.** Name the last charge session (e.g. "Kitchen 3.1A charger, short cable"), then compare sessions by average watts. Also: fastest 20-80% charge time, thermal-throttling note (average watts below 35 °C vs 40 °C+), charge curve by battery-level band, charging dropout count, wired/wireless label, battery-side kWh with cost only if you enter your tariff, and an optional 80% reached alert while logging.
 - **Search the official spec.** One button opens a Google search for your exact manufacturer and model plus "official specifications maximum charging watts amps" in your browser, only when tapped. A second button copies that search term plus a charger comparison term. The app itself has no internet permission and sends nothing.
 
+## New in V22: older log rows counted again
+
+- **Week and month summaries fixed.** V22 fixes week and month summaries undercounting older-format log rows. Existing rows are counted again in summaries and the month report, so older logged history is no longer missed.
+- Same package and signing key, so V22 installs over earlier versions and keeps your log and settings. Host-tested.
+
 ## New in V21: polished icon, much larger blue shocks
 
 
