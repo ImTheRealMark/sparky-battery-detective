@@ -1,6 +1,6 @@
 # Sparky Battery Detective
 
-**Is it an app draining your battery, a weak charger, weak signal, or the battery itself wearing out? Find out on the phone. No ADB, no PC, no account, no internet permission, no ads, no tracking.**
+**Is it an app draining your battery, a weak charger, weak signal, or the battery itself wearing out? Find out on the phone: it logs battery drain minute by minute, so you can see exactly when and how fast it falls. No ADB, no PC, no account, no internet permission, no ads, no tracking.**
 
 > **Plug in and know straight away if your charger is slow.** Live battery-side watts and mA, a plain Slow / Normal / Fast / Super fast verdict, roughly how much charge you will gain in 30 minutes, and a YOU NOW marker on a common-charger scale. Slow? Try a different cable or charger and plug in again to compare. Near full or hot, every charger slows down, so 20-70% is the fairest check.
 
