@@ -1,3 +1,27 @@
+# Sparky Battery Detective v26.0
+
+## Consistent live charging readings
+
+Dashboard, Settings preview, charging overlay, screensaver and charging notification now share one live charging state, so decimal percentage, speed verdict and time to full agree. Time to full uses smoothed current, and Super fast needs about 20 seconds of continuous sampling, so one brief spike cannot swing the estimate. No new permissions or background work; auto logging remains off by default.
+
+Installs over the previous version, keeping your log and settings. Host-tested, device test pending.
+
+Download `Sparky-Battery-Detective.apk` below (no version number in the filename).
+
+SHA-256:
+
+```text
+617362a92217a19518091cf13898d8b98a211cbdfdc00a78e7a24a73db352e07
+```
+
+Source ZIP SHA-256:
+
+```text
+24e99baed8409c83878a5c8cb2453687a2e5603acd962a797318f8be96af3c24
+```
+
+---
+
 # Sparky Battery Detective v25.0
 
 ## Crash fix, separate History and Settings tabs
