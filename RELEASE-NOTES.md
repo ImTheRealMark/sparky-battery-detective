@@ -1,3 +1,30 @@
+# Sparky Battery Detective v30.0
+
+## Light/dark UI, logging fix and shared charging state
+
+- **Light/dark UI:** the interface now supports light and dark appearance.
+- **Logging fix:** battery logging is fixed.
+- **Shared charging state:** live surfaces share the same charging state, so charging readings stay consistent.
+- **Five Debug labels** are included.
+- **Plain report header:** reports now use a plain header.
+- Logging samples were observed in host and on-device checks.
+
+Download `Sparky-Battery-Detective.apk` below (no version number in the filename).
+
+SHA-256:
+
+```text
+ccfff530acfda7e2539bd2ec53fd22b856f88b7b7496cd1e53a810ec26a3fce6
+```
+
+Source ZIP SHA-256:
+
+```text
+667a3c85153b15561b2db401ef86edb3d5adc908d7a87ef2ebbd180f19d21a53
+```
+
+---
+
 # Sparky Battery Detective v26.0
 
 ## Consistent live charging readings
