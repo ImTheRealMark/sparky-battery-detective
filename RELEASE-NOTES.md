@@ -1,3 +1,15 @@
+# Sparky Battery Detective v31.0
+
+Dashboard layout fix: battery percentage now appears once in the ring, charging and drain details wrap cleanly, and temperature, health and sample information is fully readable without clipping.
+
+No function removed. Installs over the previous release and keeps the existing log and settings.
+
+SHA-256:
+- Sparky-Battery-Detective.apk: 130070b1112cb8d2ea67bc03d8a5ba9740b6d30c699572fd5dbbec44f0176830
+- Sparky-Battery-Detective-V31-source.zip: 930e373e666ff06086958725d18eb0a0180df487deb6e7ecc36120fd8bafeee9
+
+---
+
 # Sparky Battery Detective v30.0
 
 ## Light/dark UI, logging fix and shared charging state
