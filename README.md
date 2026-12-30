@@ -4,6 +4,8 @@
 
 > **Plug in and know straight away if your charger is slow.** Live battery-side watts and mA, a plain Slow / Normal / Fast / Super fast verdict, roughly how much charge you will gain in 30 minutes, and a YOU NOW marker on a common-charger scale. Slow? Try a different cable or charger and plug in again to compare. Near full or hot, every charger slows down, so 20-70% is the fairest check.
 
+> **New in V32: report accuracy fixes.** Health and wear reporting is corrected, and app shares are capped at no more than 100%. No function removed; installs over the previous release and keeps the existing log and settings.
+>
 > **New in V31: dashboard layout fix.** Battery percentage now appears once in the ring, charging and drain details wrap cleanly, and temperature, health and sample information is fully readable without clipping. No function removed; installs over the previous release and keeps the existing log and settings.
 >
 > **New in V30: light/dark UI, logging fix and shared charging state.** The interface now supports light and dark appearance, battery logging is fixed, and live surfaces share the same charging state so readings stay consistent. There are five Debug labels, reports use a plain header, and logging samples were observed in host and on-device checks.
@@ -79,6 +81,11 @@ Charging-display previews with example readings:
 - **Plain-English verdict.** Slow / Normal / Fast / Super fast (estimate), measured watts and mA, and rough % gained in 30 minutes. Fast charging raises voltage, so watts are the main comparison, not amps alone.
 - **Label and compare chargers.** Name the last charge session (e.g. "Kitchen 3.1A charger, short cable"), then compare sessions by average watts. Also: fastest 20-80% charge time, thermal-throttling note (average watts below 35 °C vs 40 °C+), charge curve by battery-level band, charging dropout count, wired/wireless label, battery-side kWh with cost only if you enter your tariff, and an optional 80% reached alert while logging.
 - **Search the official spec.** One button opens a Google search for your exact manufacturer and model plus "official specifications maximum charging watts amps" in your browser, only when tapped. A second button copies that search term plus a charger comparison term. The app itself has no internet permission and sends nothing.
+
+## New in V32: report accuracy fixes
+- Health and wear reporting is corrected.
+- App shares are capped at no more than 100%.
+- No function removed. Installs over the previous release and keeps the existing log and settings.
 
 ## New in V31: dashboard layout fix
 
